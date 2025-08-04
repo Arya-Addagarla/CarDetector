@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		43957D7E2E416077006E2418 /* MobileNetV2_SSDLite.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 43957D7D2E416077006E2418 /* MobileNetV2_SSDLite.mlmodel */; };
+		43957D9A2E416891006E2418 /* CarRecognition.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = 43957D992E416891006E2418 /* CarRecognition.mlmodel */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		43E649D82E41485F0097B8B8 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,14 +29,29 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		43957D7D2E416077006E2418 /* MobileNetV2_SSDLite.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MobileNetV2_SSDLite.mlmodel; sourceTree = "<group>"; };
+		43957D992E416891006E2418 /* CarRecognition.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = CarRecognition.mlmodel; sourceTree = "<group>"; };
 		43E649C92E41485E0097B8B8 /* CarDetector.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CarDetector.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		43E649D72E41485F0097B8B8 /* CarDetectorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CarDetectorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		43E649E12E41485F0097B8B8 /* CarDetectorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CarDetectorUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		43957D882E4162D0006E2418 /* Exceptions for "CarDetector" folder in "CarDetector" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 43E649C82E41485E0097B8B8 /* CarDetector */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		43E649CB2E41485E0097B8B8 /* CarDetector */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				43957D882E4162D0006E2418 /* Exceptions for "CarDetector" folder in "CarDetector" target */,
+			);
 			path = CarDetector;
 			sourceTree = "<group>";
 		};
@@ -72,9 +92,19 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		43957D9B2E4168D4006E2418 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				43957D7D2E416077006E2418 /* MobileNetV2_SSDLite.mlmodel */,
+				43957D992E416891006E2418 /* CarRecognition.mlmodel */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
 		43E649C02E41485E0097B8B8 = {
 			isa = PBXGroup;
 			children = (
+				43957D9B2E4168D4006E2418 /* Models */,
 				43E649CB2E41485E0097B8B8 /* CarDetector */,
 				43E649DA2E41485F0097B8B8 /* CarDetectorTests */,
 				43E649E42E41485F0097B8B8 /* CarDetectorUITests */,
@@ -236,6 +266,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				43957D7E2E416077006E2418 /* MobileNetV2_SSDLite.mlmodel in Sources */,
+				43957D9A2E416891006E2418 /* CarRecognition.mlmodel in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -391,8 +423,11 @@
 				CODE_SIGN_ENTITLEMENTS = CarDetector/CarDetector.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48F2LV9P8R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CarDetector/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to detect cars in real time.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -428,8 +463,11 @@
 				CODE_SIGN_ENTITLEMENTS = CarDetector/CarDetector.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 48F2LV9P8R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CarDetector/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app uses the camera to detect cars in real time.";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
